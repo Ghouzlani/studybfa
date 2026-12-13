@@ -1,16 +1,16 @@
 /* Al Baraka — interface & motion
-   Loaded after the application script. Motion is short and functional (150–350 ms):
-   pages fade in, figures count up, the active menu marker slides, charts draw once. */
+   Loaded after the application script. Motion follows the transitions.dev token scale:
+   each page enters once, figures count up, the menu marker slides, charts draw once,
+   saves and copies confirm with a glass toast and a drawn check. Nothing moves on scroll. */
 (() => {
 'use strict';
 const D = document, root = D.documentElement, Q = (s, r = D) => [...r.querySelectorAll(s)], G = id => D.getElementById(id);
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const HAS = !!(window.gsap && window.ScrollTrigger);
+const HAS = !!window.gsap;
 const MO = HAS && !RM;
 /* the demo keeps everything in memory; the real app uses this browser's storage */
 const DEMO = typeof demoStore !== 'undefined';
 const store = DEMO ? demoStore : { getItem: k => { try { return localStorage.getItem(k) } catch (e) { return null } }, setItem: (k, v) => { try { localStorage.setItem(k, v) } catch (e) {} } };
-if (HAS) gsap.registerPlugin(ScrollTrigger);
 
 const svg = p => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
 const IC = {
@@ -24,12 +24,12 @@ const IC = {
 const themeBtn = G('themeBtn'), meta = D.querySelector('meta[name=theme-color]');
 const paint = t => {
   root.dataset.theme = t; store.setItem('ab-theme', t);
-  if (meta) meta.content = t === 'dark' ? '#0B1220' : '#FFFFFF';
+  if (meta) meta.content = t === 'dark' ? '#06080C' : '#EEF1F5';
   themeBtn.innerHTML = t === 'dark' ? IC.sun : IC.moon;
   themeBtn.setAttribute('aria-label', t === 'dark' ? 'Passer en mode clair' : 'Passer en mode sombre');
   themeBtn.title = themeBtn.getAttribute('aria-label');
 };
-paint(store.getItem('ab-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+paint(store.getItem('ab-theme') || 'dark');
 themeBtn.onclick = () => paint(root.dataset.theme === 'dark' ? 'light' : 'dark');
 const cmd = G('cmdBtn'); if (cmd) cmd.innerHTML = IC.search + '<span>Rechercher…</span><kbd>Ctrl K</kbd>';
 
@@ -45,15 +45,25 @@ const showBar = el => { el.classList.add('is-scrolling'); clearTimeout(el.__sb);
 addEventListener('scroll', e => { const t = e.target === D || e.target === D.body ? root : e.target; if (t instanceof Element) showBar(t); }, { capture: true, passive: true });
 if (matchMedia('(hover: hover)').matches) addEventListener('pointermove', e => { if (e.clientX > innerWidth - 22) showBar(root); }, { passive: true });
 
-/* ================= toast after each save ================= */
-const toast = D.createElement('div'); toast.id = 'toast'; toast.setAttribute('role', 'status'); D.body.append(toast);
+/* ================= glass toast: rises, draws its check, a light sweeps across ================= */
+const toast = D.createElement('div'); toast.id = 'toast'; toast.className = 't-toast'; toast.setAttribute('role', 'status'); toast.setAttribute('aria-live', 'polite');
+toast.innerHTML = '<span class="t-success-check" data-state="out" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span class="tx"></span><i class="sheen" aria-hidden="true"></i>';
+D.body.append(toast);
 let tt;
-const say = m => { toast.innerHTML = IC.check + '<span></span>'; toast.lastChild.textContent = m; toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 4000); };
+const say = (m, tone) => {
+  const c = toast.firstChild, sh = toast.lastChild;
+  toast.querySelector('.tx').textContent = m; toast.dataset.tone = tone || 'good';
+  c.setAttribute('data-state', 'out'); sh.classList.remove('go'); void toast.offsetWidth;
+  toast.classList.add('is-open'); c.setAttribute('data-state', 'in'); sh.classList.add('go');
+  clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('is-open'), 3200);
+};
+window.abSay = say;
 const u0 = window.update; window.update = function () { u0(); say(DEMO ? 'Modifications enregistrées dans la démo' : 'Modifications enregistrées'); };
 
 /* ================= figures count up ================= */
 function count(host) {
   const el = host.querySelector('.mg') || host, final = el.textContent;
+  if (el.querySelector && el.querySelector('*') && el !== host.querySelector('.mg')) return;
   const m = final.match(/-?\d[\d.\s  ]*(?:,\d+)?/);
   if (!m || !MO) return;
   const raw = m[0].trim(), comma = raw.includes(',');
@@ -66,36 +76,22 @@ function count(host) {
   gsap.to(o, { v: end, duration: .9, ease: 'power3.out', onUpdate: () => { el.textContent = pre + fmt(o.v) + post; }, onComplete: () => { el.textContent = final; } });
 }
 
-/* ================= page entrance ================= */
-let triggers = [], lastKey = null;
-const settle = () => Q('#app .chart').forEach(c => c.classList.add('in'));
+/* ================= page entrance: once per page, never tied to scrolling ================= */
+let lastKey = null;
 function enter() {
   if (!account) return;
-  triggers.forEach(t => t.kill()); triggers = [];
   const key = account.user + '|' + page, fresh = key !== lastKey; lastKey = key;
-  if (!MO || !fresh) { settle(); return; }
+  const app = G('app');
+  if (!MO || !fresh) return;
+  /* charts draw once on page entry; the class goes away so later re-renders stay still */
+  app.classList.add('anim'); clearTimeout(app.__anim); app.__anim = setTimeout(() => app.classList.remove('anim'), 1500);
   const head = Q('#app .hero-dash,#app .dashboard-intro');
-  const stats = Q('#app .stats .card').filter(c => c.getBoundingClientRect().top < innerHeight);
-  gsap.fromTo(head, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: .3, ease: 'power2.out' });
-  if (stats.length) {
-    gsap.fromTo(stats, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .35, stagger: .04, ease: 'power2.out', delay: .05 });
-    stats.forEach(c => Q('.metric', c).forEach(count));
+  const tiles = Q('#app .kpi').filter(c => c.getBoundingClientRect().top < innerHeight);
+  gsap.fromTo(head, { opacity: 0, y: 8, filter: 'blur(3px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: .4, ease: 'power3.out', clearProps: 'filter' });
+  if (tiles.length) {
+    gsap.fromTo(tiles, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .5, stagger: .04, ease: 'power3.out', delay: .06, clearProps: 'transform' });
+    tiles.forEach(c => Q('.metric', c).forEach(count));
   }
-  /* the rest appears as it scrolls into view, once */
-  const blocks = Q('#app .card,#app .toolbar,#app .quicklinks,#app .note,#app .notice,#app .sectiontitle').filter(el => !stats.includes(el));
-  gsap.set(blocks, { opacity: 0, y: 10 });
-  triggers.push(...ScrollTrigger.batch(blocks, {
-    start: 'top 95%', once: true,
-    onEnter: els => {
-      gsap.to(els, { opacity: 1, y: 0, duration: .35, stagger: .04, ease: 'power2.out', overwrite: true });
-      els.forEach(el => {
-        if (el.classList.contains('chart')) setTimeout(() => el.classList.add('in'), 80);
-        Q('.metric', el).forEach(count);
-        Q('.bar span', el).forEach(b => gsap.from(b, { width: 0, duration: .8, ease: 'power3.out', delay: .1 }));
-      });
-    }
-  }));
-  requestAnimationFrame(() => ScrollTrigger.refresh());
 }
 new MutationObserver(enter).observe(G('app'), { childList: true });
 
