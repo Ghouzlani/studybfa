@@ -7,7 +7,7 @@ const $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g
 const zones=['Centre','Sud','Est','Nord-Est'], quartiers=[['Anfa','Maârif','Sidi Belyout','Mers Sultan'],['Hay Hassani','Oulfa','Aïn Chock','Sidi Maârouf'],['Ben M’Sick','Sbata','Moulay Rachid','Sidi Othmane'],['Hay Mohammadi','Aïn Sebaâ','Sidi Bernoussi','Sidi Moumen']];
 const accounts=[{user:'patron',role:'patron',name:'Patron'},{user:'superviseur',role:'superviseur',name:'Superviseur'},...zones.map((z,i)=>({user:'commercial'+(i+1),role:'commercial',name:'Commercial '+(i+1)+' · '+z,zone:i})),...[1,2,3].map(i=>({user:'livreur'+i,role:'livreur',name:'Livreur '+i,driver:i}))];
 accounts.push({user:'manager',role:'manager',name:'Manager · consultation'},{user:'client',role:'client',name:'Client · Épicerie Atlas 1',clientId:1});
-const password='Albaraka2026!', key='albaraka-complet-v3'; let account=null,page='dashboard',period=monthNow(),draftCount=0;
+const password='Albaraka123', key='albaraka-complet-v3'; let account=null,page='dashboard',period=monthNow(),draftCount=0;
 const statusLabel={en_attente:'En attente',validee:'Validée',affectee:'Affectée',livree:'Livrée',refusee:'Refusée'}, methodLabel={especes:'Espèces',cheque:'Chèque',credit:'À crédit'};
 // Marges en couleur : rouge < 10 %, jaune de 10 % à moins de 25 %, vert ≥ 25 % (taux de marge = marge / coût d'achat)
 const mBand=r=>r===null||r===undefined||!Number.isFinite(Number(r))?null:r<10?'low':r<25?'mid':'high', mBandLabel={low:'Faible · moins de 10 %',mid:'Moyenne · 10 à 25 %',high:'Forte · 25 % et plus'};
