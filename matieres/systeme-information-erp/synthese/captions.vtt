@@ -1,0 +1,259 @@
+WEBVTT
+
+00:00.600 --> 00:03.151
+Bonjour, et bienvenue sur Study BFA.
+
+00:03.151 --> 00:11.700
+Dans cette vidéo, on résume le cours sur les systèmes d'information : les ERP, le cloud, les processus, et la notation BPMN.
+
+00:13.200 --> 00:19.413
+Un système d'information, un SI, réunit plusieurs ressources, pour gérer l'information de l'entreprise.
+
+00:19.813 --> 00:20.823
+Des personnes.
+
+00:21.223 --> 00:22.311
+Du matériel.
+
+00:22.711 --> 00:23.802
+Des logiciels.
+
+00:24.202 --> 00:24.939
+Des données.
+
+00:25.339 --> 00:26.468
+Et des procédures.
+
+00:26.868 --> 00:31.294
+Donc, même sans aucun logiciel, une entreprise a un système d'information.
+
+00:32.794 --> 00:35.687
+Ce système a quatre fonctions, à connaître par cœur.
+
+00:36.087 --> 00:38.190
+Collecter : on enregistre l'information.
+
+00:38.590 --> 00:40.284
+Mémoriser : on la conserve.
+
+00:40.684 --> 00:42.884
+Traiter : on calcule, on trie, on résume.
+
+00:43.284 --> 00:46.638
+Et diffuser : on la transmet à la bonne personne, au bon moment.
+
+00:48.138 --> 00:51.128
+L'entreprise elle-même se compose de trois systèmes.
+
+00:51.528 --> 00:54.802
+Le système de pilotage fixe les objectifs, et décide.
+
+00:55.202 --> 00:59.298
+Le système d'information fait circuler les données entre les deux autres.
+
+00:59.698 --> 01:03.660
+Et le système opérant réalise le travail concret, comme la production.
+
+01:04.060 --> 01:10.673
+Les données, elles, sont stockées dans une base, gérée par un SGBD, et interrogée avec le langage SQL.
+
+01:12.173 --> 01:15.341
+Passons à l'ERP, ou progiciel de gestion intégré.
+
+01:15.341 --> 01:20.473
+Un seul logiciel pour gérer toute l'entreprise, avec une base de données commune.
+
+01:20.873 --> 01:26.236
+Ses points forts : des données cohérentes, moins de doublons, et un seul environnement pour tous les services.
+
+01:26.636 --> 01:33.579
+Ses points faibles : il coûte cher, certaines fonctions restent inutilisées, et l'entreprise doit souvent adapter ses méthodes.
+
+01:33.979 --> 01:35.956
+Exemples : SAP, Oracle, Sage.
+
+01:35.956 --> 01:39.251
+Et du côté des logiciels libres, Odoo ou Dolibarr.
+
+01:40.751 --> 01:46.144
+Le cloud computing, c'est utiliser par Internet des ressources informatiques distantes.
+
+01:46.144 --> 01:48.289
+Il existe trois niveaux de service.
+
+01:48.689 --> 01:52.819
+IaaS : il fournit l'infrastructure : le calcul, le réseau, le stockage.
+
+01:53.219 --> 01:57.485
+Le PaaS fournit une plateforme, pour développer et exécuter des applications.
+
+01:57.885 --> 02:00.641
+Et le SaaS fournit le logiciel, prêt à utiliser.
+
+02:01.041 --> 02:04.934
+Plus on avance vers le SaaS, plus le fournisseur s'occupe de la technique.
+
+02:06.434 --> 02:09.214
+Le cloud est pratique, mais il faut rester prudent.
+
+02:09.614 --> 02:14.387
+Ses avantages : des ressources à la demande, un paiement à l'usage, et un accès partout.
+
+02:14.788 --> 02:22.197
+Ses limites : moins de contrôle, une dépendance au prestataire, et des questions de confidentialité, selon le pays où sont les données.
+
+02:23.697 --> 02:27.495
+Autre distinction classique : le processus métier, et le workflow.
+
+02:27.895 --> 02:34.284
+Le processus métier, c'est un enchaînement d'activités, avec un début, une fin, et un résultat qui a de la valeur.
+
+02:34.684 --> 02:40.956
+Le workflow, c'est l'automatisation de ce processus, avec des règles, des responsables, et des alertes.
+
+02:41.356 --> 02:46.803
+Par exemple, une demande de congé : elle est envoyée, validée, puis enregistrée, automatiquement.
+
+02:48.303 --> 02:53.042
+Pour dessiner un processus, on utilise une notation standard : le BPMN.
+
+02:53.042 --> 02:55.016
+Voici ses symboles principaux.
+
+02:55.416 --> 02:58.698
+La piscine : un participant, par exemple une entreprise.
+
+02:59.098 --> 03:02.295
+Le couloir : un service, ou un rôle, dans cette piscine.
+
+03:02.695 --> 03:04.762
+La tâche : un verbe, et un objet.
+
+03:04.762 --> 03:06.708
+Par exemple, valider la demande.
+
+03:07.108 --> 03:10.189
+L'événement : le début, un moment intermédiaire, ou la fin.
+
+03:10.589 --> 03:13.686
+Le flux de séquence donne l'ordre, dans une même piscine.
+
+03:14.086 --> 03:17.061
+Et le flux de message relie deux piscines différentes.
+
+03:18.561 --> 03:21.486
+Quand le chemin se divise, on utilise un branchement.
+
+03:21.486 --> 03:22.407
+Il y en a trois.
+
+03:22.407 --> 03:23.707
+C'est la question piège.
+
+03:24.107 --> 03:25.532
+XOR : un seul chemin.
+
+03:25.532 --> 03:27.863
+La demande est acceptée, ou refusée.
+
+03:28.263 --> 03:30.985
+AND, c'est-à-dire « et » : tous les chemins, en parallèle.
+
+03:31.385 --> 03:34.852
+Et OR, c'est-à-dire « ou » : un ou plusieurs chemins, selon les conditions.
+
+03:36.351 --> 03:40.117
+Le système d'information relie aussi l'entreprise à l'extérieur.
+
+03:40.117 --> 03:41.623
+Quatre sigles à connaître.
+
+03:42.023 --> 03:44.153
+B2B : entre deux entreprises.
+
+03:44.553 --> 03:47.400
+B2C : entre une entreprise et un consommateur.
+
+03:47.800 --> 03:50.768
+B2A : entre une entreprise et une administration.
+
+03:51.168 --> 03:54.303
+Et A2C : entre une administration et un particulier.
+
+03:55.803 --> 03:58.345
+Dernier thème : l'Internet des objets, l'IoT.
+
+03:58.345 --> 04:00.943
+Des objets physiques qui échangent des données.
+
+04:01.343 --> 04:04.208
+Dans la maison et la santé, comme un bracelet connecté.
+
+04:04.608 --> 04:07.081
+Dans l'industrie, l'énergie ou l'agriculture.
+
+04:07.481 --> 04:09.159
+Et dans les villes intelligentes.
+
+04:09.559 --> 04:12.404
+Mais chaque connexion est aussi une porte d'entrée.
+
+04:12.404 --> 04:13.826
+Il faut donc la sécuriser.
+
+04:15.326 --> 04:16.221
+À vous de jouer.
+
+04:16.221 --> 04:19.379
+Une demande est acceptée, ou refusée, mais jamais les deux.
+
+04:19.379 --> 04:20.747
+Quel branchement choisir ?
+
+04:25.747 --> 04:26.083
+XOR.
+
+04:26.083 --> 04:27.967
+Un seul chemin est possible.
+
+04:29.467 --> 04:30.545
+Deuxième question.
+
+04:30.545 --> 04:33.780
+Vous utilisez une messagerie en ligne, prête à l'emploi.
+
+04:33.780 --> 04:35.312
+Quel service cloud est-ce ?
+
+04:40.312 --> 04:41.117
+C'est du SaaS.
+
+04:41.117 --> 04:43.477
+Le logiciel est prêt, vous n'installez rien.
+
+04:44.977 --> 04:45.747
+Résumons.
+
+04:46.147 --> 04:49.842
+Le système d'information collecte, mémorise, traite et diffuse.
+
+04:50.242 --> 04:53.091
+L'ERP, c'est un logiciel, et une base commune.
+
+04:53.490 --> 04:56.178
+Le workflow, c'est un processus automatisé.
+
+04:56.578 --> 04:58.739
+Et les branchements : XOR, un seul.
+
+04:58.739 --> 04:59.399
+AND, tous.
+
+04:59.399 --> 05:00.599
+OR, un ou plusieurs.
+
+05:02.099 --> 05:08.168
+Pour vous entraîner, retrouvez les fiches, les flashcards et les quiz de cette matière sur Study BFA.
+
+05:08.168 --> 05:09.893
+Bon courage, et à très vite !

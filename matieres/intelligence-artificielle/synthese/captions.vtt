@@ -1,0 +1,271 @@
+WEBVTT
+
+00:00.600 --> 00:02.855
+Bonjour, et bienvenue sur Study BFA.
+
+00:02.855 --> 00:09.681
+Dans cette vidéo, on résume le cours d'intelligence artificielle : comprendre l'IA, puis savoir bien lui parler.
+
+00:11.181 --> 00:18.063
+L'intelligence artificielle, ce sont des techniques qui permettent à une machine de réaliser des tâches liées à quatre domaines.
+
+00:18.463 --> 00:20.588
+Le langage : lire, écrire, répondre.
+
+00:20.988 --> 00:23.193
+L'apprentissage, à partir de données.
+
+00:23.593 --> 00:26.117
+La perception, comme reconnaître une image.
+
+00:26.517 --> 00:27.582
+Et la décision.
+
+00:27.982 --> 00:28.791
+Mais attention.
+
+00:28.791 --> 00:32.586
+Réussir une tâche ne veut pas dire que la machine comprend comme un humain.
+
+00:34.086 --> 00:35.531
+Comparons justement les deux.
+
+00:35.931 --> 00:39.496
+L'humain apporte la créativité, les émotions et l'expérience.
+
+00:39.896 --> 00:45.712
+L'IA apporte la rapidité, la précision sur certaines tâches, et l'utilisation de beaucoup de données.
+
+00:46.112 --> 00:50.351
+Le test de Turing évalue si une machine peut discuter comme un humain.
+
+00:50.351 --> 00:53.934
+Mais réussir ce test n'est pas obligatoire pour parler d'IA.
+
+00:55.433 --> 00:58.569
+Le cours distingue deux types d'intelligence artificielle.
+
+00:58.969 --> 01:00.381
+L'ANI, l'IA spécialisée.
+
+01:00.381 --> 01:02.696
+Elle est faite pour des tâches précises.
+
+01:02.696 --> 01:05.012
+C'est celle que l'on utilise aujourd'hui.
+
+01:05.412 --> 01:06.889
+Et l'AGI, l'IA générale.
+
+01:06.889 --> 01:09.489
+Elle saurait faire toutes sortes de tâches.
+
+01:09.489 --> 01:11.734
+C'est encore un objectif de recherche.
+
+01:13.234 --> 01:15.550
+On la rencontre déjà sous plusieurs formes.
+
+01:15.950 --> 01:17.467
+Les chatbots : on leur écrit.
+
+01:17.867 --> 01:19.566
+Les voicebots : on leur parle.
+
+01:19.966 --> 01:23.966
+Et les systèmes de recommandation, comme sur Netflix ou Spotify.
+
+01:25.466 --> 01:26.974
+Trois mots reviennent toujours.
+
+01:26.974 --> 01:29.142
+Ils s'emboîtent, du plus large au plus précis.
+
+01:29.542 --> 01:31.036
+L'IA, c'est le domaine entier.
+
+01:31.436 --> 01:35.536
+Le machine learning en fait partie : la machine apprend à partir de données.
+
+01:35.936 --> 01:39.025
+Et le deep learning est une branche du machine learning.
+
+01:39.025 --> 01:42.059
+Il utilise des réseaux de neurones, à plusieurs couches.
+
+01:43.560 --> 01:46.161
+En machine learning, retenez deux grandes tâches.
+
+01:46.561 --> 01:48.507
+La régression prédit une quantité.
+
+01:48.507 --> 01:50.454
+Par exemple, le prix d'un logement.
+
+01:50.854 --> 01:53.444
+La classification prédit une catégorie.
+
+01:53.444 --> 01:56.292
+Par exemple, un message indésirable, ou non.
+
+01:57.792 --> 01:59.589
+L'IA a aussi des conséquences.
+
+01:59.589 --> 02:04.632
+Le cours présente une vision optimiste, une vision pessimiste, et une vision réaliste.
+
+02:04.632 --> 02:06.313
+Voici les points à connaître.
+
+02:06.713 --> 02:10.440
+La désinformation, avec les vidéos truquées et les faux commentaires.
+
+02:10.840 --> 02:12.284
+Les atteintes à la vie privée.
+
+02:12.684 --> 02:16.265
+L'emploi : certains métiers changent ou disparaissent, d'autres apparaissent.
+
+02:16.665 --> 02:18.858
+Et la productivité, qui peut augmenter.
+
+02:20.358 --> 02:25.658
+En entreprise, un bon projet relie ce que l'IA sait faire, à ce qui apporte de la valeur.
+
+02:25.658 --> 02:26.895
+On avance par étapes.
+
+02:27.295 --> 02:28.851
+Vérifier que c'est utile.
+
+02:29.251 --> 02:30.466
+Vérifier les données.
+
+02:30.866 --> 02:31.598
+Tester.
+
+02:31.998 --> 02:32.730
+Évaluer.
+
+02:33.130 --> 02:34.713
+Améliorer, puis recommencer.
+
+02:35.113 --> 02:37.028
+Et collaborer, tout au long du projet.
+
+02:38.528 --> 02:40.666
+Deuxième partie : le prompting.
+
+02:40.666 --> 02:45.342
+Un prompt, c'est ce que vous envoyez à l'IA pour obtenir une réponse.
+
+02:45.342 --> 02:49.684
+ChatGPT, par exemple, utilise un grand modèle de langage, un LLM.
+
+02:50.084 --> 02:51.447
+Un bon prompt est clair.
+
+02:51.847 --> 02:52.886
+Il est direct.
+
+02:53.286 --> 02:54.658
+Et il donne le contexte.
+
+02:56.157 --> 02:58.501
+Pour le construire, pensez à quatre éléments.
+
+02:58.901 --> 03:00.749
+L'instruction : la tâche à faire.
+
+03:01.149 --> 03:02.880
+Le contexte : la situation.
+
+03:03.281 --> 03:04.746
+Les données que vous fournissez.
+
+03:05.146 --> 03:07.225
+Et le format attendu pour la réponse.
+
+03:08.725 --> 03:10.286
+Regardez la différence.
+
+03:10.686 --> 03:12.905
+Un prompt vague : parle-moi de la TVA.
+
+03:12.905 --> 03:15.635
+L'IA ne sait pas pour qui, ni sous quelle forme.
+
+03:16.035 --> 03:22.337
+Un prompt précis : explique la TVA à un étudiant débutant, en cinq points, avec un exemple chiffré.
+
+03:22.337 --> 03:24.353
+La réponse sera bien plus utile.
+
+03:25.853 --> 03:27.651
+Et quatre astuces pour aller plus loin.
+
+03:28.051 --> 03:31.294
+Utilisez des verbes précis : résume, compare, explique.
+
+03:31.694 --> 03:33.822
+Donnez un exemple du résultat voulu.
+
+03:34.222 --> 03:35.673
+Dites ce qu'il faut éviter.
+
+03:36.073 --> 03:38.837
+Et enchaînez plusieurs prompts, une étape à la fois.
+
+03:38.837 --> 03:40.141
+C'est le prompt chaining.
+
+03:41.641 --> 03:42.550
+À vous de jouer.
+
+03:42.550 --> 03:46.135
+On veut prédire si un client va rembourser son crédit, oui ou non.
+
+03:46.135 --> 03:47.579
+De quelle tâche s'agit-il ?
+
+03:52.579 --> 03:53.957
+C'est une classification.
+
+03:53.957 --> 03:55.866
+Oui ou non, ce sont deux catégories.
+
+03:57.366 --> 03:58.310
+Deuxième question.
+
+03:58.310 --> 03:59.849
+Réponds en cinq points courts.
+
+03:59.849 --> 04:01.389
+Quel élément du prompt est-ce ?
+
+04:06.389 --> 04:07.313
+C'est le format.
+
+04:07.313 --> 04:09.977
+On indique la forme et la longueur de la réponse.
+
+04:11.477 --> 04:12.247
+Résumons.
+
+04:12.647 --> 04:16.043
+L'IA réalise des tâches, sans forcément comprendre comme nous.
+
+04:16.443 --> 04:20.389
+Le deep learning fait partie du machine learning, qui fait partie de l'IA.
+
+04:20.789 --> 04:23.901
+Un bon prompt : instruction, contexte, données, et format.
+
+04:24.301 --> 04:26.581
+Et surtout, vérifiez toujours la réponse.
+
+04:28.080 --> 04:34.149
+Pour vous entraîner, retrouvez les fiches, les flashcards et les quiz de cette matière sur Study BFA.
+
+04:34.149 --> 04:35.874
+Bon courage, et à très vite !

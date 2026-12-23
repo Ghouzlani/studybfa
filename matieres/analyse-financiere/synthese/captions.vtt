@@ -1,0 +1,289 @@
+WEBVTT
+
+00:00.600 --> 00:02.973
+Bonjour, et bienvenue sur Study BFA.
+
+00:02.973 --> 00:08.617
+Dans cette vidéo, on résume tout le cours d'analyse financière, du CPC jusqu'aux ratios.
+
+00:09.017 --> 00:13.106
+On cherche à répondre à une seule question : est-ce que cette entreprise va bien ?
+
+00:14.606 --> 00:17.211
+Pour y répondre, le cours utilise trois outils.
+
+00:17.611 --> 00:21.776
+Le CPC explique comment le résultat s'est formé pendant l'exercice.
+
+00:22.176 --> 00:25.854
+Le bilan montre si l'entreprise est en équilibre à une date donnée.
+
+00:26.254 --> 00:30.145
+Et les ratios permettent de comparer, dans le temps, ou avec le même secteur.
+
+00:30.545 --> 00:33.085
+On calcule, on interprète, puis on décide.
+
+00:34.586 --> 00:36.115
+Premier outil : le CPC.
+
+00:36.115 --> 00:37.453
+Il se lit par étapes.
+
+00:37.853 --> 00:40.100
+D'abord, le résultat d'exploitation.
+
+00:40.100 --> 00:41.800
+C'est l'activité habituelle.
+
+00:42.200 --> 00:46.014
+On ajoute le résultat financier, et on obtient le résultat courant.
+
+00:46.414 --> 00:50.288
+On ajoute le résultat non courant, et on arrive au résultat avant impôt.
+
+00:50.688 --> 00:53.363
+On retire l'impôt, et voilà le résultat net.
+
+00:54.863 --> 00:58.487
+Pour aller plus loin, on utilise l'état des soldes de gestion.
+
+00:58.487 --> 01:00.156
+Deux soldes sont essentiels.
+
+01:00.156 --> 01:01.249
+Prenons un exemple.
+
+01:01.649 --> 01:05.192
+La marge brute, sur les marchandises revendues : cent mille dirhams.
+
+01:05.592 --> 01:08.197
+La production de l'exercice : cinq cent mille.
+
+01:08.597 --> 01:13.673
+On retire la consommation, c'est-à-dire ce que l'on achète aux autres : trois cent cinquante mille.
+
+01:14.073 --> 01:17.148
+Il reste la valeur ajoutée : deux cent cinquante mille.
+
+01:17.148 --> 01:19.400
+C'est la richesse créée par l'entreprise.
+
+01:19.800 --> 01:23.606
+On retire ensuite les impôts et taxes, et les charges de personnel.
+
+01:24.006 --> 01:27.041
+On obtient l'excédent brut d'exploitation, ou EBE.
+
+01:27.041 --> 01:28.529
+Ici, cent mille dirhams.
+
+01:28.529 --> 01:32.576
+C'est le surplus de l'activité, avant les dotations et les intérêts.
+
+01:34.075 --> 01:37.327
+Autre notion clé : la capacité d'autofinancement, la CAF.
+
+01:37.327 --> 01:40.354
+C'est la ressource que l'entreprise produit elle-même.
+
+01:40.754 --> 01:43.352
+Méthode additive : on part du résultat net.
+
+01:43.352 --> 01:48.902
+On ajoute les dotations, on retire les reprises, et on corrige les cessions d'immobilisations.
+
+01:49.302 --> 01:51.683
+Méthode soustractive : on part de l'EBE.
+
+01:51.683 --> 01:56.039
+On ajoute les produits encaissables, et on retire les charges décaissables.
+
+01:56.439 --> 02:01.043
+L'autofinancement, c'est ce qui reste de la CAF après la distribution des bénéfices.
+
+02:02.543 --> 02:08.443
+Avant de comparer deux entreprises, on déplace certains postes, pour refléter la réalité économique.
+
+02:08.843 --> 02:14.539
+La redevance de crédit-bail est répartie entre dotations aux amortissements, et charges financières.
+
+02:14.939 --> 02:18.379
+Le personnel intérimaire rejoint les charges de personnel.
+
+02:18.779 --> 02:22.327
+Et la sous-traitance est partagée, entre les achats et le personnel.
+
+02:23.826 --> 02:25.428
+Deuxième outil : le bilan.
+
+02:25.428 --> 02:27.861
+Trois indicateurs à connaître absolument.
+
+02:28.261 --> 02:33.091
+Le fonds de roulement, le FR : le financement permanent, moins l'actif immobilisé.
+
+02:33.091 --> 02:34.779
+Ici, deux cent mille dirhams.
+
+02:35.179 --> 02:41.380
+Le besoin en fonds de roulement, le BFR : l'actif circulant, moins le passif circulant, hors trésorerie.
+
+02:41.380 --> 02:42.679
+Ici, cent vingt mille.
+
+02:43.079 --> 02:45.948
+Et la trésorerie nette : le FR, moins le BFR.
+
+02:45.948 --> 02:48.193
+Il reste quatre-vingt mille dirhams.
+
+02:48.593 --> 02:52.638
+Si le FR est plus grand que le BFR, la trésorerie est positive.
+
+02:52.638 --> 02:58.073
+Si elle est négative, on examine les échéances, sans parler tout de suite de faillite.
+
+02:59.574 --> 03:02.087
+Le bilan peut être présenté de deux façons.
+
+03:02.087 --> 03:03.743
+Ne mélangez pas leurs règles.
+
+03:04.143 --> 03:09.113
+Le bilan fonctionnel classe par fonction : investissement, financement, exploitation.
+
+03:09.113 --> 03:12.522
+Il est en valeurs brutes, et avant répartition du résultat.
+
+03:12.922 --> 03:16.425
+Le bilan financier classe par liquidité et par exigibilité.
+
+03:16.425 --> 03:19.869
+Il est en valeurs nettes, et après répartition du résultat.
+
+03:21.369 --> 03:24.676
+Pour passer au bilan financier, on reclasse certains postes.
+
+03:25.076 --> 03:28.941
+Le stock outil, gardé en permanence, passe dans l'actif immobilisé.
+
+03:29.341 --> 03:32.303
+Les titres de placement très liquides passent en trésorerie.
+
+03:32.703 --> 03:37.650
+Les non-valeurs, comme les frais préliminaires, sont retirées de l'actif et des capitaux propres.
+
+03:38.050 --> 03:41.731
+Et la part des dettes à payer dans l'année passe dans le passif circulant.
+
+03:43.231 --> 03:44.773
+Troisième outil : les ratios.
+
+03:44.773 --> 03:46.623
+En voici six qui reviennent souvent.
+
+03:47.023 --> 03:51.188
+La rentabilité commerciale : le résultat net, sur le chiffre d'affaires.
+
+03:51.588 --> 03:55.918
+La rentabilité financière : le résultat net, sur les capitaux propres.
+
+03:56.318 --> 04:00.643
+L'autonomie financière : les capitaux propres, sur le financement permanent.
+
+04:00.643 --> 04:03.676
+Le repère du cours est de plus de cinquante pour cent.
+
+04:04.076 --> 04:08.169
+La capacité de remboursement : les dettes de financement, sur la CAF.
+
+04:08.169 --> 04:10.508
+On évite de dépasser quatre à cinq fois.
+
+04:10.908 --> 04:14.978
+La liquidité générale : l'actif circulant, sur les dettes à court terme.
+
+04:15.378 --> 04:21.029
+Et le délai clients : l'en-cours clients, sur les ventes TTC, multiplié par trois cent soixante jours.
+
+04:22.528 --> 04:24.662
+Dernière notion : l'effet de levier.
+
+04:24.662 --> 04:28.525
+S'endetter peut-il améliorer la rentabilité des capitaux propres ?
+
+04:28.525 --> 04:31.870
+On compare la rentabilité économique et le taux d'intérêt.
+
+04:32.270 --> 04:38.927
+Si la rentabilité économique est plus élevée que le taux d'intérêt, la dette améliore la rentabilité financière.
+
+04:39.327 --> 04:41.557
+Si les deux sont égales, l'effet est nul.
+
+04:41.957 --> 04:45.265
+Et si elle est plus faible, la dette dégrade la rentabilité.
+
+04:45.665 --> 04:46.553
+Mais attention.
+
+04:46.553 --> 04:50.606
+Même positif, le levier ne prouve pas que l'entreprise pourra rembourser.
+
+04:52.106 --> 04:52.999
+À vous de jouer.
+
+04:52.999 --> 04:58.146
+Le fonds de roulement est de cent cinquante mille dirhams, et le BFR, de cent quatre-vingt mille.
+
+04:58.146 --> 04:59.827
+Quelle est la trésorerie nette ?
+
+05:04.827 --> 05:06.255
+Moins trente mille dirhams.
+
+05:06.255 --> 05:08.857
+Le fonds de roulement ne couvre pas tout le besoin.
+
+05:10.357 --> 05:11.382
+Deuxième question.
+
+05:11.382 --> 05:14.297
+Quel solde mesure la richesse créée par l'entreprise ?
+
+05:19.297 --> 05:20.735
+C'est la valeur ajoutée.
+
+05:20.735 --> 05:25.508
+Elle est ensuite partagée entre les salariés, l'État, les prêteurs et l'entreprise.
+
+05:27.008 --> 05:27.778
+Résumons.
+
+05:28.178 --> 05:30.484
+Le CPC montre d'où vient le résultat.
+
+05:30.884 --> 05:33.441
+La valeur ajoutée est la richesse créée.
+
+05:33.441 --> 05:35.561
+L'EBE, le surplus d'exploitation.
+
+05:35.561 --> 05:37.369
+La CAF, la ressource interne.
+
+05:37.769 --> 05:40.848
+La trésorerie nette, c'est le FR moins le BFR.
+
+05:41.248 --> 05:43.169
+Et un ratio seul ne veut rien dire.
+
+05:43.169 --> 05:44.556
+Il faut toujours comparer.
+
+05:46.056 --> 05:52.125
+Pour vous entraîner, retrouvez les fiches, les flashcards et les quiz de cette matière sur Study BFA.
+
+05:52.125 --> 05:53.850
+Bon courage, et à très vite !

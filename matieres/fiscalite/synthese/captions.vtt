@@ -1,0 +1,325 @@
+WEBVTT
+
+00:00.600 --> 00:02.945
+Bonjour, et bienvenue sur Study BFA.
+
+00:02.945 --> 00:09.410
+Dans cette vidéo, on résume l'essentiel du cours de fiscalité : la TVA, puis l'impôt sur les sociétés.
+
+00:09.810 --> 00:11.873
+Le but, c'est de comprendre la logique.
+
+00:11.873 --> 00:14.452
+Les détails, vous les retrouverez dans vos fiches.
+
+00:15.952 --> 00:18.286
+Commençons par deux mots que l'on confond souvent.
+
+00:18.686 --> 00:20.693
+Le droit fiscal, ce sont les règles.
+
+00:20.693 --> 00:23.839
+Elles disent comment l'impôt est établi, collecté et payé.
+
+00:24.239 --> 00:27.990
+La fiscalité, c'est l'application pratique et technique de ces règles.
+
+00:29.490 --> 00:33.074
+Premier grand thème : la taxe sur la valeur ajoutée, la TVA.
+
+00:33.074 --> 00:35.306
+Il faut bien distinguer trois notions.
+
+00:35.706 --> 00:40.293
+La TVA facturée, c'est celle que l'entreprise ajoute à ses ventes imposables.
+
+00:40.693 --> 00:46.674
+La TVA récupérable, c'est celle qu'elle supporte sur ses achats, et qui peut ouvrir droit à déduction.
+
+00:47.074 --> 00:51.548
+Et la TVA déductible, c'est celle dont toutes les conditions légales sont remplies.
+
+00:51.948 --> 00:52.885
+Donc attention.
+
+00:52.885 --> 00:56.164
+Récupérable ne veut pas dire automatiquement déductible.
+
+00:57.664 --> 01:00.826
+Le cours classe les opérations en plusieurs catégories.
+
+01:00.826 --> 01:02.407
+Voici comment les regrouper.
+
+01:02.807 --> 01:04.941
+D'abord, les opérations hors champ.
+
+01:04.941 --> 01:06.542
+La TVA ne les concerne pas.
+
+01:06.942 --> 01:09.985
+Les opérations exonérées sans droit à déduction.
+
+01:09.985 --> 01:13.152
+On ne facture pas la TVA, et on ne la récupère pas.
+
+01:13.552 --> 01:16.516
+Les opérations exonérées avec droit à déduction.
+
+01:16.516 --> 01:21.476
+Pas de TVA sur la vente, mais on peut récupérer celle des achats, sous conditions.
+
+01:21.876 --> 01:24.497
+Les opérations obligatoirement imposables.
+
+01:24.497 --> 01:28.581
+Le cours en fait deux catégories : avec, ou sans droit à déduction.
+
+01:28.981 --> 01:33.697
+Les opérations imposables par option, lorsque l'entreprise choisit la TVA.
+
+01:34.097 --> 01:38.571
+Et enfin, les opérations en suspension de TVA, un régime particulier.
+
+01:40.071 --> 01:42.442
+À quel moment doit-on la TVA à l'État ?
+
+01:42.442 --> 01:43.746
+Cela dépend du régime.
+
+01:44.146 --> 01:48.586
+Dans le régime des encaissements, la TVA est exigible quand le client paie.
+
+01:48.586 --> 01:51.449
+S'il paie la moitié, on doit la moitié de la TVA.
+
+01:51.849 --> 02:00.233
+Dans le régime des débits, qui est une option, elle est exigible dès que la créance est inscrite en comptabilité, même si le client n'a pas encore payé.
+
+02:01.733 --> 02:02.958
+Passons au calcul.
+
+02:02.958 --> 02:06.825
+La formule est simple : TVA exigible, moins TVA déductible.
+
+02:06.825 --> 02:09.854
+Prenons un exemple, au taux de vingt pour cent.
+
+02:10.254 --> 02:14.234
+L'entreprise réalise deux cent mille dirhams de ventes hors taxes.
+
+02:14.234 --> 02:16.492
+La TVA exigible est de quarante mille.
+
+02:16.892 --> 02:20.025
+Elle a cent vingt mille dirhams d'achats admissibles.
+
+02:20.025 --> 02:22.578
+La TVA déductible est de vingt-quatre mille.
+
+02:22.978 --> 02:24.985
+Elle doit donc seize mille dirhams à l'État.
+
+02:25.385 --> 02:27.374
+Et si le résultat est négatif ?
+
+02:27.374 --> 02:32.037
+C'est un crédit de TVA, généralement reportable sur les périodes suivantes.
+
+02:33.537 --> 02:35.572
+Trois repères à connaître pour l'examen.
+
+02:35.972 --> 02:38.962
+Un million de dirhams de chiffre d'affaires taxable.
+
+02:38.962 --> 02:42.008
+À partir de ce montant, la déclaration est mensuelle.
+
+02:42.008 --> 02:44.941
+En dessous, elle est trimestrielle, sauf exceptions.
+
+02:45.341 --> 02:47.862
+Cinq mille dirhams, par jour et par fournisseur.
+
+02:48.262 --> 02:51.177
+Et cinquante mille dirhams, par mois et par fournisseur.
+
+02:51.577 --> 02:54.128
+Ces deux limites concernent le droit à déduction.
+
+02:54.128 --> 02:56.627
+Ce ne sont pas des plafonds généraux de paiement.
+
+02:58.127 --> 03:03.104
+Certaines entreprises ont des activités avec droit à déduction, et d'autres sans droit.
+
+03:03.104 --> 03:06.045
+Pour leurs dépenses communes, on utilise un prorata.
+
+03:06.445 --> 03:11.363
+Prenons A, le chiffre d'affaires avec droit à déduction : sept cent cinquante mille dirhams.
+
+03:11.763 --> 03:14.960
+Et B, le chiffre d'affaires sans droit : deux cent cinquante mille.
+
+03:15.360 --> 03:17.787
+Le prorata, c'est A, divisé par A plus B.
+
+03:17.787 --> 03:19.579
+Ici, soixante-quinze pour cent.
+
+03:19.979 --> 03:25.229
+Pour une dépense commune avec dix mille dirhams de TVA, on déduit donc sept mille cinq cents.
+
+03:26.729 --> 03:30.882
+Après l'achat d'une immobilisation, la TVA déduite peut être corrigée.
+
+03:30.882 --> 03:32.871
+Il y a deux mécanismes différents.
+
+03:33.271 --> 03:36.470
+Le défaut de conservation, quand le bien sort trop tôt.
+
+03:36.470 --> 03:40.868
+Il faut le garder soixante mois pour un meuble, et dix ans pour un immeuble.
+
+03:40.868 --> 03:43.895
+Sinon, on doit souvent reverser une partie de la TVA.
+
+03:44.295 --> 03:49.295
+Et la variation du prorata, quand il change de plus de cinq points pendant les cinq années.
+
+03:49.295 --> 03:51.306
+En hausse, déduction complémentaire.
+
+03:51.306 --> 03:52.556
+En baisse, reversement.
+
+03:54.056 --> 03:57.392
+Deuxième grand thème : l'impôt sur les sociétés, l'IS.
+
+03:57.392 --> 04:00.425
+On ne taxe pas directement le résultat comptable.
+
+04:00.425 --> 04:01.759
+On le corrige d'abord.
+
+04:02.159 --> 04:05.481
+On part du résultat comptable : les produits, moins les charges.
+
+04:05.881 --> 04:07.649
+On ajoute les réintégrations.
+
+04:07.649 --> 04:11.126
+Par exemple, une charge comptabilisée, mais non déductible.
+
+04:11.526 --> 04:13.050
+On retire les déductions.
+
+04:13.050 --> 04:16.390
+Par exemple, un produit comptabilisé, mais non imposable.
+
+04:16.790 --> 04:18.715
+Et on obtient le résultat fiscal.
+
+04:18.715 --> 04:20.809
+C'est lui qui sert de base à l'impôt.
+
+04:21.209 --> 04:25.709
+Piège classique : les charges déductibles ont déjà réduit le résultat comptable.
+
+04:25.709 --> 04:27.875
+On ne les déduit pas une deuxième fois.
+
+04:29.375 --> 04:33.503
+Pour qu'une charge soit déductible, le cours retient six conditions générales.
+
+04:33.903 --> 04:35.408
+Elle est liée à l'exploitation.
+
+04:35.808 --> 04:37.066
+Elle est comptabilisée.
+
+04:37.465 --> 04:39.148
+Elle est justifiée par une pièce.
+
+04:39.548 --> 04:41.434
+Elle est rattachée au bon exercice.
+
+04:41.834 --> 04:43.566
+Son montant n'est pas exagéré.
+
+04:43.966 --> 04:46.819
+Et elle est supportée définitivement par l'entreprise.
+
+04:48.320 --> 04:50.505
+Appliquons cela sur un petit exemple.
+
+04:50.905 --> 04:53.611
+Le résultat comptable est de cent mille dirhams.
+
+04:54.011 --> 04:57.101
+Une charge de vingt mille dirhams n'est pas déductible.
+
+04:57.101 --> 04:57.984
+On la réintègre.
+
+04:58.384 --> 05:01.284
+Un produit de cinq mille dirhams n'est pas imposable.
+
+05:01.284 --> 05:01.982
+On le déduit.
+
+05:02.382 --> 05:05.492
+Le résultat fiscal est de cent quinze mille dirhams.
+
+05:06.992 --> 05:07.993
+À vous de jouer.
+
+05:07.993 --> 05:13.174
+La TVA exigible est de trente mille dirhams, et la TVA déductible, de trente-six mille.
+
+05:13.174 --> 05:14.646
+Quelle est la situation ?
+
+05:19.646 --> 05:22.688
+C'est un crédit de TVA de six mille dirhams.
+
+05:22.688 --> 05:26.338
+La TVA déductible est plus élevée que la TVA exigible.
+
+05:27.838 --> 05:28.829
+Deuxième question.
+
+05:28.829 --> 05:32.063
+Une charge est comptabilisée, mais elle n'est pas déductible.
+
+05:32.063 --> 05:32.741
+Que fait-on ?
+
+05:37.741 --> 05:38.770
+On la réintègre.
+
+05:38.770 --> 05:41.071
+Elle augmente donc le résultat fiscal.
+
+05:42.571 --> 05:43.341
+Résumons.
+
+05:43.741 --> 05:48.161
+La TVA due, c'est la TVA exigible, moins la TVA déductible.
+
+05:48.561 --> 05:52.216
+Le prorata sert aux dépenses communes : A, divisé par A plus B.
+
+05:52.616 --> 05:58.059
+Le résultat fiscal, c'est le résultat comptable, plus les réintégrations, moins les déductions.
+
+05:58.459 --> 06:03.376
+Et gardez toujours le même réflexe : vérifier les conditions légales avant de déduire.
+
+06:04.876 --> 06:10.945
+Pour vous entraîner, retrouvez les fiches, les flashcards et les quiz de cette matière sur Study BFA.
+
+06:10.945 --> 06:12.670
+Bon courage, et à très vite !
