@@ -88,6 +88,7 @@ def make_pdf(destination, subject, number, title, notes, normal, bold):
     style = pdf_styles(normal, bold)
     doc = SimpleDocTemplate(str(destination),pagesize=A4,rightMargin=18*mm,leftMargin=18*mm,
                             topMargin=21*mm,bottomMargin=19*mm,
+                            invariant=1,  # no timestamp: unchanged notes give an unchanged file
                             title=f"{subject} — Chapitre {number} : {title}",author="Study BFA")
     story = [Paragraph(f"CHAPITRE {number}",style["chapter"]),
              Paragraph(escape(title),style["title"])]
@@ -105,6 +106,7 @@ def main():
     target = Path("fiches")
     target.mkdir(exist_ok=True)
     count = 0
+    written = set()
     for filename, (slug, subject) in SUBJECTS.items():
         chapters = load_chapters(Path("assets") / filename)
         for index, chapter in enumerate(chapters):
@@ -112,7 +114,12 @@ def main():
             notes = chapter.get("notes",[])
             if not notes:
                 raise ValueError(f"Empty notes for {slug} chapter {number}")
-            out = target / f"{slug}-chapitre-{number}.pdf"
+            # File names follow the position in the course: several units can belong to one
+            # official chapter (the three ratio units are all "Chapitre 3").
+            out = target / f"{slug}-chapitre-{index+1}.pdf"
+            if out in written:
+                raise ValueError(f"PDF would be overwritten: {out}")
+            written.add(out)
             make_pdf(out,subject,number,chapter["title"],notes,normal,bold)
             count += 1
     # Business English uses an HTML-authored revision sheet rather than JSON chapters.
@@ -138,7 +145,7 @@ def main():
     make_pdf(target / "business-english-chapitre-1.pdf", "Business English", 1,
              "Workplace Communication", english_notes, normal, bold)
     count += 1
-    assert count == 46, f"Expected 46 published subject PDFs, got {count}"
+    assert count == 49, f"Expected 49 published subject PDFs, got {count}"
     print(f"Generated {count} prose-only PDFs from the same notes the website displays.")
 
 if __name__ == "__main__":
